@@ -4,9 +4,6 @@
 
 Sudoku verifier using zkSNARK.
 
-## 📺 LIVE ON
-
-https://zksnark-sudoku.surge.sh/
 
 ## 📜 zksnark
 
